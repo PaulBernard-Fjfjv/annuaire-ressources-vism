@@ -1,0 +1,352 @@
+[
+  {
+    "type": "Numéros D'Urgence",
+    "nom": "Service National D'Accueil Téléphonique Pour L'Enfance En Danger",
+    "objet": "Disponible 24h/24, 7j/7",
+    "site": "https://www.allo119.gouv.fr/",
+    "contact": "119",
+    "image": "https://www.jeunes.gouv.fr/sites/default/files/styles/page_header/public/2022-08/snated-119-png-709.png?itok=fscboGx_"
+  },
+  {
+    "type": "Numéros D'Urgence",
+    "nom": "Contacts Et Sites Utiles",
+    "objet": "Généraliste",
+    "site": "https://enfance.gouv.fr/contacts-et-sites-utiles"
+  },
+  {
+    "type": "Ciivise",
+    "nom": "Pour Une Protection Urgente",
+    "site": "https://www.ciivise.fr/pour-une-protection-urgente/",
+    "image": "https://solidarites.gouv.fr/sites/solidarite/files/styles/w_1200/public/2024-03/ciivise.jpg.webp?itok=qW76KtI-"
+  },
+  {
+    "type": "Etat",
+    "nom": "Les Associations De Prévention Et De Lutte Contre Les Violences Sexistes Et Sexuelles",
+    "objet": "Les associations nationales;",
+    "site": "https://arretonslesviolences.gouv.fr/associations-de-lutte-contre-les-violences-sexistes-et-sexuelles"
+  },
+  {
+    "type": "Etat",
+    "nom": "Les Associations De Prévention Et De Lutte Contre Les Violences Sexistes Et Sexuelles",
+    "objet": "Les associations près de cez vous;",
+    "site": "https://arretonslesviolences.gouv.fr/associations-de-lutte-contre-les-violences-sexistes-et-sexuelles/associations"
+  },
+  {
+    "type": "Association",
+    "nom": "Collectif Feministe Contre Le Viol",
+    "objet": "Numéro vert, gratuit  lundi au vendredi, 10 h à 19h",
+    "action": "Numéro vert, gratuit  lundi au vendredi, 10 h à 19h",
+    "site": "https://cfcv.asso.fr/",
+    "telephone": "08 00 05 95 95"
+  },
+  {
+    "type": "Association",
+    "nom": "Innocence En Danger",
+    "objet": "De la prévention à la reconstruction. Violences sexuelles aux enfants",
+    "action": "Innocence en Danger s’engage dans la protection juridique des victimes, ; dans l’aide et le soutien psychothérapeutique, la prévention et la recherche",
+    "site": "https://www.innocenceendanger.org/"
+  },
+  {
+    "type": "Association",
+    "nom": "L'Enfant Bleu",
+    "objet": "Lutte contre l'enfance maltraitée",
+    "action": "Soutien psychologique aux enfants maltraités. Partie dédiée aux professionnels",
+    "adresse": "01 56 56 62 62 Enfantbleu.Org",
+    "site": "https://enfantbleu.org/",
+    "telephone": "01 56 56 62 62"
+  },
+  {
+    "type": "Association",
+    "nom": "Enfance Et Partage",
+    "objet": "De la prévention à llutte contre les violences faites aux enfants",
+    "action": "Défense des droits des victimes",
+    "adresse": "20 Rue Edouard Pailleron 75019 Paris",
+    "site": "https://enfance-et-partage.org/",
+    "telephone": "09 72 23 84 09",
+    "email": "contact@aivi.org"
+  },
+  {
+    "type": "Institut",
+    "nom": "Centre De Psychotrauma De L'Instiut De Victimologie",
+    "objet": "Accompagner les victimes de l'inceste",
+    "action": "Consultations psychologiques, psychiatriques, thérapies",
+    "adresse": "2 Avenue Richard 75010 Paris",
+    "site": "https://www.cpiv.org/lieux-de-consultation",
+    "telephone": "01 43 80 44 40",
+    "contact": "Secrétariat du lundi au vendredi, de 9h00 à 18h00"
+  },
+  {
+    "type": "Association",
+    "nom": "Enfance Majuscule",
+    "objet": "Bien traitance et droits de l'enfance",
+    "action": "consultations juridiques ou psychologiques, toute personne confrontée à des situations de maltraitances à enfants.; Elle se porte partie civile aux côtés des victimes, afin de dénoncer les carences et les dysfonctionnements de notre système de protection de l’enfance, et permettre à la parole des enfants d’être entendue.",
+    "adresse": "2 Rue Des Longs Prés, 92100 Boulogne-Billancourt",
+    "site": "https://enfance-majuscule.fr/",
+    "telephone": "06 38 10 54 23"
+  },
+  {
+    "type": "Association",
+    "nom": "Ose. Œuvre De Secours Aux Enfants",
+    "objet": "Protection de l'enfance",
+    "action": "6 MECS (Maisons d’enfants à caractère social); Un service de placement familial; 5 services de milieu ouvert, implantés sur 8 sites.; Maison des Sources qui permet une action de prévention thérapeutique pour la petite enfance; Service Protection Médiation Prévention (PMP) qui apporte une aide aux familles en difficulté concernées par la violence intra et extra-familiale.; Conseil éducatif aux familles pour un soutien spécifique et une aide à la parentalité aux familles juives.",
+    "adresse": "117, Rue Du Faubourg Du Temple 75010 Paris",
+    "site": "https://www.ose-france.org/",
+    "telephone": "01 53 38 20 20"
+  },
+  {
+    "type": "Tribunal",
+    "nom": "Antenne Du Barreau De Paris",
+    "objet": "Comission office. Avocats MNA. Prévention info milieu scolaire.",
+    "adresse": "8 Place Sainte Opportune 75001",
+    "telephone": "01 42 36 34 87"
+  },
+  {
+    "type": "Police",
+    "nom": "Brigade De Protection Des Mineurs De Paris",
+    "objet": "Enquêtes. Protection de l'enfance",
+    "adresse": "36 Rue De Bastion 75 017 Paris",
+    "telephone": "01 87 27 81 05"
+  },
+  {
+    "type": "Association",
+    "nom": "La Voix De L'Enfant",
+    "objet": "Permanences juridiques de La Voix de l’Enfant tous les mercredis après-midi, de 14h30 à 18h 01 56 96 03 02",
+    "site": "https://www.lavoixdelenfant.org/",
+    "telephone": "01 56 96 03 03"
+  },
+  {
+    "type": "Association",
+    "nom": "Le Planning Familial Paris",
+    "objet": "Service de santé sexuelles",
+    "action": "Dès sa création, Le Planning familial a rencontré beaucoup de femmes victimes de violences sexistes et sexuelles. Des actions d’écoute et d’accompagnement, des partenariats avec les structures dans la prise en charge des victimes ont ainsi été développés. La parole libérée a sorti les violences de la sphère privée et en a fait une question sociale et politique.",
+    "site": "https://www.planning-familial.org/fr"
+  },
+  {
+    "type": "Association; Fédération",
+    "nom": "France Victimes",
+    "objet": "Prévention, protection et accompagnement des victimes",
+    "action": "Définition et évaluation des missions d’aide aux victimes; Coordination et le soutien aux associations d’aide aux victimes adhérentes; Information et la sensibilisation des professionnels et du public à l'aide aux victimes",
+    "adresse": "27, Avenue Parmentier 75011 Paris, ",
+    "site": "https://www.france-victimes.fr/",
+    "telephone": "01 41 83 42 01",
+    "email": "contact@france-victimes.fr",
+    "contact": "N° Aide aux Victimes : 116 006; (Service et appel gratuits - 7j; 7); Courriel :; Accueil administratif :"
+  },
+  {
+    "type": "Association",
+    "nom": "Association Européenne Contre Les Violences Faites Aux Femmes Au Travail; Défense Des Victimes De Violences Sexuelles Au Travail",
+    "objet": "Aider sous toutes ses formes les femmes subissant les agressions sexuelles",
+    "action": "boîte à outils, formation, information",
+    "site": "https://www.avft.org/",
+    "telephone": "01 45 84 24 24",
+    "email": "contact@avft.org"
+  },
+  {
+    "type": "Association",
+    "nom": "Acpe Agir Contre La Prostitution Des Enfants",
+    "objet": "L’ACPE lutte essentiellement contre toutes les formes d’exploitations sexuelles des enfants : proxénétisme sur mineur, traite des êtres humains, recours à la prostitution de mineur, tourisme sexuel impliquant des enfants,",
+    "action": ";     Sensibilisation;     Actions juridiques;     Actions internationales;     Formations;     Groupes de parole;     Accompagnement psychoéducatif ;",
+    "adresse": "14, Rue Mondétour, 75001 Paris",
+    "site": "https://www.acpe-asso.org/",
+    "telephone": "01 40 26 91 51"
+  },
+  {
+    "type": "Conseil National",
+    "nom": "Conseil National Des Femmes Françaises",
+    "objet": "le CNFF contribue aux travaux et diffuse auprès des décideurs les résolutions adoptées par son Assemblée Générale, comme celles relatives à la protection des femmes et des enfants contre le viol, à la protection des enfants contre la pornographie ;",
+    "action": "Le CNFF diffuse et promeut auprès des décideurs politiques, économiques, sociaux et des partenaires institutionnels, les réflexions et les propositions issues de ses travaux.; Il participe au travail de concertation, de proposition et de représentation au sein des différentes instances nationales traitant de la condition des Femmes, et relaye les grandes orientations et actions de la Ministre et de son Ministère du Droit des femmes auprès des Associations Adhérentes ainsi que des Déléguées Régionales. Le CNFF est membre actif de la coordination du CNL-CAFF qui constitue le pôle femme au sein de la CPCA avec les coordinations membres, le CNIDFF et la CLEF.",
+    "site": "https://www.cnff.fr/",
+    "telephone": "06 74 66 48 16"
+  },
+  {
+    "type": "Association",
+    "nom": "Association Mémoire Traumatique",
+    "objet": "identification, la protection et la prise en charge des victimes de violences par une meilleure information du public et par la formation des professionnels impliqués, d'améliorer leur orientation et leur accès à des soins spécialisés de qualité, et aussi d'améliorer la connaissance et compréhension des conséquences des violences, dans l'optique de lutter contre toutes les violences et d'améliorer leur prévention. Peuvent être membres toutes les personnes qui souhaitent soutenir notre activité en s'y associant, même sans faire aucun don.",
+    "action": "l'information et la recherche sur les conséquences psychotraumatiques des violences. Ressources",
+    "site": "https://www.memoiretraumatique.org/"
+  },
+  {
+    "type": "Fédération",
+    "nom": "Fédération Nationale Gams Groupe Pour L’Abolition Des Mutilations Sexuelles, Des Mariages Forcés Et Autres Pratiques Traditionnelles Néfastes À La Santé Des Femmes Et Des Enfants.",
+    "objet": "lutte contre toutes les formes de violences faites aux femmes et aux filles et plus particulièrement :;     les mutilations sexuelles féminines;     les mariages forcés et/ou précoces;     les autres pratiques traditionnelles néfastes à la santé des femmes et des filles",
+    "action": "la sensibilisation pour les publics concernés par ces pratiques néfastes (PMI, collèges, lycées, centres de planification, etc.);     l’accueil, l’aide et le soutien personnalisés à des fillettes, jeunes filles et femmes menacées ou victimes de ces pratique. Accueil possible par des professionnels parlant les langues vernaculaires et pouvant conduire des médiations intra-familiales;         ⇒ comme des professionnels;     l’animation de formation initiale et continue pour les professionnels sociaux, médico-sociaux, éducatifs ;;     le conseil technique pour les professionnels du social, de la santé, de l’éducation ;;     la mise à disposition d’un fonds documentaire spécifique ;;     la participation à des actions de réflexion (colloques, séminaires, conférences-débats, etc.)",
+    "adresse": "Federationgams.Com",
+    "site": "https://federationgams.org/",
+    "telephone": "01 43 48 10 87"
+  },
+  {
+    "type": "Association",
+    "nom": "Le Monde À Travers Un Regard",
+    "objet": "Lutte contre l’inceste et la pédocriminalité; par l’action, l’information et l’art.",
+    "action": "Groupes de parole mixtes. Ateliers artistiques ou de bien-être.; Un forum. Informer et/ou orienter. Prévenir. ; MILITER : Manifeste pour imprescriptibilité de l’inceste.; Ressources pour adultes protecteurs.",
+    "site": "https://lemondeatraversunregard.org/"
+  },
+  {
+    "type": "Association",
+    "nom": "L'Amicale Du Nid",
+    "objet": "« aller vers » les personnes en situation de prostitution, sur les lieux de prostitution – d’accompagnement global et spécifique vers la sortie de la prostitution et l’insertion sociale; de recherche, de prévention et de formation sur la question de la prostitution; de lutte contre le système prostitutionnel.",
+    "action": "Accueil, accompagnement, formation, recherche, prévention, recherche.",
+    "adresse": "21, Rue Du Château D’Eau, 75010 Paris",
+    "site": "https://amicaledunid.org/"
+  },
+  {
+    "type": "Association",
+    "nom": "Mouvement Du Nid",
+    "objet": "Avec les personnes prostituées; contre le système prostitueur",
+    "action": "Rencontre, accompagnement, prévention, formation.",
+    "adresse": "8 Bis Rue Dagobert, Bp 63, 92114 Clichy Cedex",
+    "site": "https://mouvementdunid.org/"
+  },
+  {
+    "type": "Association",
+    "nom": "Oveo. Observatoire De La Violence Éducative Ordinaire.",
+    "objet": "favoriser, développer et promouvoir le plus largement possible l'information de l'opinion publique et des responsables politiques sur la pratique de la violence éducative ordinaire, c'est-à-dire des diverses formes de violence utilisées quotidiennement dans les familles, les écoles, les institutions et dans toute la société pour éduquer les enfants.",
+    "action": "Observer et dénoncer de façon critique les pratiques, les discours, l’évolution du droit et de la recherche concernant la violence éducative ordinaire et la domination adulte, ainsi que leurs modes de reproduction et de transmission.;  ; Contribuer à développer la prise de conscience de la réalité de la violence éducative ordinaire et de la domination adulte, de leurs différentes formes et de leurs conséquences au niveau individuel et sociétal.; Ressources et supports permettant de diffuser des informations sur la violence éducative ordinaire et la domination adulte.; Favoriser la prise de parole et la capacité d’agir des jeunes êtres humains.",
+    "site": "https://www.oveo.org/"
+  },
+  {
+    "type": "Blog",
+    "nom": "Inceste Omerta",
+    "objet": "témoignage; prise de conscience.",
+    "action": "Accompagnement",
+    "site": "http://inceste-omerta.over-blog.com/contact"
+  },
+  {
+    "type": "Site Web",
+    "nom": "Balance Ton Porc",
+    "objet": "témoignage violence agressions sexuelles",
+    "site": "https://www.balancetonporc.com/inceste-argent-et-omerta/"
+  },
+  {
+    "type": "Carthographie",
+    "nom": "Paré Contre L'Exploitation Sexuelle Des Mineurs",
+    "objet": "Déployé depuis décembre 2022 et inscrit dans la stratégie nationale de lutte contre le système prostitutionnel et l’exploitation sexuelle (2024), le programme PARÉ vise à favoriser le repérage, l’accompagnement et l’orientation des jeunes victimes ou en risque, ainsi que de leurs proches et des professionnels confrontés à ces situations.",
+    "action": "carte interactive vous permet de repérer les ressources disponibles près de chez vous",
+    "site": "https://www.droitdenfance.org/pare-prostitution-des-mineurs/"
+  },
+  {
+    "type": "Carthographie",
+    "nom": "Centre Hubertine Auclert",
+    "objet": "Cette carte a été conçue pour aider les professionnel·les à orienter les femmes victimes de violence vers des dispositifs spécialisés. Près de 400 dispositifs recensés.",
+    "action": "viol",
+    "site": "https://orientationviolences.hubertine.fr/"
+  },
+  {
+    "type": "Association",
+    "nom": "Paris Aide Aux Victimes (PAV)",
+    "objet": "Association d'aide aux victimes qui apporte un soutien juridique et psychologique aux victimes d'infractions à Paris",
+    "action": "Accueil, écoute et orientation des victimes vers des professionnels; permanences juridiques et psychologiques; antennes Sud et Nord ouvertes en semaine",
+    "adresse": "12 rue Charles Fourier, 75013 Paris / 22 rue Jacques Kellner, 75017 Paris",
+    "site": "https://pav75.fr",
+    "telephone": "01 87 04 21 36 / 01 53 06 83 50",
+    "email": "contact13@pav75.fr",
+    "contact": "Se rendre sur place du lundi au vendredi pour rencontrer un juriste ou un psychologue"
+  },
+  {
+    "type": "Association / Ressource en ligne",
+    "nom": "Centre de Victimologie pour Mineurs (CVM)",
+    "objet": "Site de ressources psychoéducatives pour victimes mineures, parents et professionnels",
+    "action": "Fournit des fiches d'information sur les violences sexuelles, la procédure judiciaire, les examens médicaux et leurs conséquences; n'assure pas de suivi personnalisé",
+    "adresse": "47 rue Archereau, 75019 Paris / 5 place Copernic, 91080 Évry-Courcouronnes",
+    "site": "https://www.cvm-asso.org",
+    "telephone": "01 42 00 43 25 / 01 43 07 97 34",
+    "contact": "Consultation via le site; voir la page 'Contact' pour un formulaire"
+  },
+  {
+    "type": "Centre de santé",
+    "nom": "Maison des Femmes de Saint-Denis",
+    "objet": "Centre de soin et d'accompagnement des femmes victimes de violences, notamment sexuelles",
+    "action": "Consultations médicales, psychologiques et sociales; accompagnement juridique; orientation vers l'hôpital et associations partenaires",
+    "adresse": "Chemin du Moulin Basset, 93200 Saint-Denis",
+    "site": "https://lamaisondesfemmes.fr",
+    "telephone": "01 42 35 61 28",
+    "email": "contact@lamaisondesfemmes.fr",
+    "contact": "secretariat.mdf@ch-stdenis.fr ; planning@ch-stdenis.fr"
+  },
+  {
+    "type": "Association de justice restaurative",
+    "nom": "La Valise",
+    "objet": "Association proposant un accompagnement extrajudiciaire et des rencontres de justice restaurative pour victimes et auteurs de violences sexuelles, sexistes et conjugales",
+    "action": "Médiation, groupes de parole et orientation vers des professionnel·le·s; soutien psychologique et administratif",
+    "adresse": "44 rue Bayard, 31000 Toulouse",
+    "site": "https://associationlavalise.fr",
+    "telephone": "06 25 49 70 91",
+    "email": "contact@associationlavalise.fr"
+  },
+  {
+    "type": "Association",
+    "nom": "Colosse aux Pieds d'Argile",
+    "objet": "Association de prévention et d'accompagnement contre les violences sexuelles, le harcèlement et le bizutage dans le sport et les milieux scolaires",
+    "action": "Sensibilisation et formation des professionnels; accompagnement psychologique et juridique des victimes; intervention dans les clubs et établissements",
+    "adresse": "24 avenue Gaston Phoebus, 40990 Saint-Paul-lès-Dax",
+    "site": "https://www.colosse.fr",
+    "telephone": "05 58 48 40 48",
+    "email": "contact@colosse.fr"
+  },
+  {
+    "type": "Centre de ressources",
+    "nom": "CRIAVS Île-de-France",
+    "objet": "Centre ressources pour les intervenant·e·s auprès d'auteurs de violences sexuelles",
+    "action": "Accompagnement et formation des professionnel·le·s; documentation et orientation vers des structures spécialisées",
+    "adresse": "Hôpitaux de Saint-Maurice, 14 rue du Val d’Osne, 94410 Saint-Maurice",
+    "site": "https://criavs.fr",
+    "telephone": "01 56 29 17 28",
+    "email": "contact@criavs.fr"
+  },
+  {
+    "type": "Ligne d'écoute",
+    "nom": "Dispositif STOP - FFCRIAVS",
+    "objet": "Service téléphonique d'orientation et de prévention pour les personnes attirées par les enfants, afin de prévenir les passages à l'acte",
+    "action": "Écoute confidentielle par des professionnel·le·s, orientation vers des soins et des structures spécialisées",
+    "site": "https://www.dispositifstop.fr",
+    "telephone": "0 806 23 10 63"
+  },
+  {
+    "type": "Ligne d'écoute",
+    "nom": "Numéro National 3018 - e-Enfance",
+    "objet": "Plateforme d'écoute et d'assistance pour les jeunes victimes de cyberharcèlement, de chantage numérique et de violences en ligne",
+    "action": "Accompagne les victimes et leur famille pour faire cesser les violences numériques, supprimer des contenus et déposer plainte; accessible par téléphone, chat, appli ou Messenger 7 j/7 de 9h à 23h",
+    "site": "https://www.3018.fr",
+    "telephone": "3018",
+    "contact": "Disponible par chat via l'application 3018 ou Messenger"
+  },
+  {
+    "type": "Association",
+    "nom": "Association EVA",
+    "objet": "Association d'écoute et de soutien pour les victimes d'inceste et de violences sexuelles",
+    "action": "Ligne d'écoute nationale, consultations psychologiques à Nantes et Saint-Nazaire, groupes de parole pour victimes et proches",
+    "adresse": "35 rue Paul Bert, 44100 Nantes",
+    "site": "https://www.association-eva.org",
+    "telephone": "02 22 06 89 03",
+    "email": "contact@association-eva.org",
+    "contact": "Consultations sur rendez-vous"
+  },
+  {
+    "type": "Association",
+    "nom": "Institut Français pour la Justice Restaurative (IFJR)",
+    "objet": "Association nationale qui promeut et développe la justice restaurative en France",
+    "action": "Formation, recherche et accompagnement des professionnels pour mettre en place des programmes de justice restaurative; orientation des victimes et auteurs vers des dispositifs adaptés",
+    "adresse": "Villa Piot – 46 boulevard d'Alsace Lorraine, 64000 Pau",
+    "site": "https://justicerestaurative.org",
+    "telephone": "05 59 27 46 88",
+    "email": "formation@justicerestaurative.org"
+  },
+  {
+    "type": "Association",
+    "nom": "Association AREVI (Action, Recherche et Échange entre les Victimes d’Inceste)",
+    "objet": "Association qui propose des groupes de parole et des ateliers pour les victimes d'inceste, et mène des recherches sur les traumatismes intrafamiliaux",
+    "action": "Organisation de groupes de soutien anonymes et gratuits; sensibilisation et recherche sur l'inceste; permanence d'accueil",
+    "adresse": "23 rue Greneta, 75002 Paris",
+    "email": "assoarevi@gmail.com",
+    "contact": "Groupes de parole gratuits à la Maison des Associations"
+  },
+  {
+    "type": "Site Web",
+    "nom": "Violences-sexuelles.info",
+    "objet": "Site d'information et de sensibilisation consacré aux violences sexuelles, destiné aux professionnels, aux étudiants, aux personnes concernées et au grand public. La plateforme vise à améliorer les connaissances sur les violences sexuelles, leurs conséquences et les modalités d'accompagnement des victimes.",
+    "action": "Mise à disposition de ressources documentaires, vidéos, définitions, données statistiques et outils pédagogiques relatifs aux violences sexuelles. Le site propose des contenus accessibles permettant de mieux comprendre les mécanismes des violences, leurs impacts sur les victimes et les enjeux de prévention, de repérage et d'accompagnement. Il favorise également la diffusion des connaissances scientifiques et le travail en réseau entre professionnels.",
+    "site": "https://violences-sexuelles.info",
+    "contact": "Projet porté par le CRIAVS Île-de-France (Centre Ressources pour les Intervenants auprès des Auteurs de Violences Sexuelles).",
+    "image": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_248/https://violences-sexuelles.info/wp-content/uploads/2018/10/cropped-cropped-logo1200.png"
+  }
+]

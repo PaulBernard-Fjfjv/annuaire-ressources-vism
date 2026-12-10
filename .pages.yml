@@ -1,0 +1,41 @@
+content:
+- name: annuaire
+  label: Fiches de l’annuaire
+  type: file
+  path: ressources.json
+  list: true
+  operations:
+    delete: false
+  fields:
+  - name: type
+    label: Type
+    type: string
+    required: true
+  - name: nom
+    label: Nom
+    type: string
+    required: true
+  - name: objet
+    label: Objet
+    type: text
+  - name: action
+    label: Action
+    type: text
+  - name: adresse
+    label: Adresse
+    type: string
+  - name: site
+    label: Site internet
+    type: string
+  - name: telephone
+    label: Téléphone
+    type: string
+  - name: email
+    label: E-mail
+    type: string
+  - name: contact
+    label: Autre contact
+    type: text
+  - name: image
+    label: URL de l’illustration
+    type: string
