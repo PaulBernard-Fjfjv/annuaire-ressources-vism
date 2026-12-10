@@ -64,6 +64,8 @@ function render() {
     const text = Object.keys(columns).map(key => entry[key] || '').join(' ').toLocaleLowerCase('fr');
     return terms.every(term => text.includes(term));
   }).sort((a,b) => direction * (a[sort] || '').localeCompare(b[sort] || '', 'fr'));
+  const active = filters.filter(input => input.checked).length;
+  byId('filtres').textContent = 'Filtres et tri' + (active ? ' (' + active + ')' : '');
   const start = page * size;
   table.replaceChildren();
   for (const entry of result.slice(start, start + size)) {
@@ -114,6 +116,20 @@ async function init() {
   byId('avant').onclick = () => { page--; render(); };
   byId('fermer').onclick = () => dialog.close();
   dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
+  byId('filtres').onclick = () => {
+    const panel = byId('reglages');
+    panel.hidden = !panel.hidden;
+    byId('filtres').setAttribute('aria-expanded', String(!panel.hidden));
+  };
+  function changeView() {
+    const show = location.hash === '#carte';
+    byId('carte').hidden = !show;
+    for (const element of [table, byId('etat'), document.querySelector('nav'), document.querySelector('.tools')]) element.hidden = show;
+    if (show) showMap(entries, openEntry);
+  }
+  window.addEventListener('hashchange', changeView);
+  byId('retour').onclick = () => { location.hash = 'fiches'; requestAnimationFrame(() => byId('voirCarte').focus()); };
+  changeView();
   render();
 }
 

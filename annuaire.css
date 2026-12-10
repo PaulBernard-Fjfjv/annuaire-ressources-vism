@@ -40,3 +40,9 @@ dialog img { max-width:min(100%,14rem) }
 dialog p { white-space:pre-line; margin:.65rem 0 }
 :focus-visible { outline:3px solid #1464a0; outline-offset:2px }
 @media(max-width:40rem) { .wrap { width:calc(100% - 1.5rem) } #annuaire { grid-template-columns:1fr } .options { align-items:flex-start; flex-direction:column } .mast { gap:.4rem } }
+[hidden]{display:none!important}
+.switches{display:flex;align-items:center;gap:.8rem;margin-top:.5rem}.switches a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+#etat{margin:1rem 0 .6rem}#carte{background:white;padding:1rem}#plan{height:clamp(18rem,51vh,34rem);background:#eef1ef;margin:.6rem 0;z-index:0}
+#carte li{margin:.5rem 0;overflow-wrap:anywhere}#adresses{padding-left:1rem}#adresses button{color:var(--green);text-align:left}#carte details{margin:.7rem 0}
+.pin{background:#08733a;border:2px solid white;border-radius:50%;box-shadow:0 0 0 1px #13452c}
+@media(max-width:40rem){.mast{padding-block:.25rem}.mast img{width:7rem}.intro{padding:.8rem 0}.intro h1{font-size:1.55rem}.lead{font-size:1rem}.tools{padding:.65rem .8rem}.search{font-size:.95rem}.search input{padding:.5rem}.switches{margin-top:.25rem}.switches button{border:0;background:#f0f5f1;color:var(--green)}#etat{font-size:.9rem;margin:.5rem 0}article{padding:.85rem 1rem;gap:.3rem}}

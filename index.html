@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Annuaire partenarial · Fondation Jeunesse Feu Vert</title>
-<link rel="stylesheet" href="annuaire.css"><script defer src="annuaire.js"></script></head>
+<link rel="stylesheet" href="annuaire.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><script defer src="carte.js"></script><script defer src="annuaire.js"></script></head>
 <body><header><div class="wrap mast"><a href="https://www.jeunessefeuvert.com/"><img src="https://www.jeunessefeuvert.com/storage/logo/jeunessefeuvert-logo.svg" alt="Fondation Jeunesse Feu Vert — accueil"></a><a href="https://app.pagescms.org/">Espace du comité</a></div></header>
 <main class="wrap"><div class="intro"><h1>Annuaire partenarial</h1><p class="lead">Violences sexuelles et inceste sur mineurs</p></div>
 <section class="tools" aria-label="Recherche et filtres"><label class="search">Rechercher une ressource<input type="search" id="recherche" placeholder="Nom, ville, mission…"></label>
-<fieldset><legend>Filtrer par thème</legend>    <label><input type='checkbox' class='keyword-filter' value='inceste'> Inceste</label>
+<div class="switches"><button type="button" id="filtres" aria-controls="reglages" aria-expanded="false">Filtres et tri</button><a href="#carte" id="voirCarte">Voir la carte</a></div><div id="reglages" hidden><fieldset><legend>Filtrer par thème</legend>    <label><input type='checkbox' class='keyword-filter' value='inceste'> Inceste</label>
 <label><input type='checkbox' class='keyword-filter' value='viol'> Viol</label>
 <label><input type='checkbox' class='keyword-filter' value='soin'> Soin</label>
 <label><input type='checkbox' class='keyword-filter' value='accompagnement'> Accompagnement</label>
@@ -13,10 +13,12 @@
 <label><input type='checkbox' class='keyword-filter' value='prévention'> Prévention</label>
 <label><input type='checkbox' class='keyword-filter' value='victimes'> Victimes</label>
 <label><input type='checkbox' class='keyword-filter' value='enfants'> Enfants</label>
-</fieldset></section>
-<div class="options"><p id="etat" role="status">Chargement des fiches…</p><div>
+</fieldset>
+<div class="options">
 <label>Trier par <select id="tri"></select></label>
 <button id="ordre" aria-label="Inverser le sens du tri">A → Z</button>
-<label>Afficher <select id="taille"><option>10</option><option>25</option><option>50</option><option>100</option></select></label></div></div>
+<label>Afficher <select id="taille"><option>10</option><option>25</option><option>50</option><option>100</option></select></label></div></div></section>
+<section id="carte" hidden aria-labelledby="titreCarte"><h2 id="titreCarte">Carte des adresses</h2><p id="bilan" role="status"></p><div id="plan" aria-label="Carte interactive"></div><details><summary>Liste des adresses</summary><ul id="adresses"></ul></details><button id="retour">Revenir aux fiches</button></section>
+<p id="etat" role="status">Chargement des fiches…</p>
 <section id="annuaire" aria-label="Fiches des ressources"></section><nav aria-label="Pagination"><button id="avant" disabled>Précédent</button><button id="apres" disabled>Suivant</button></nav>
 </main><dialog id="detail" aria-labelledby="titre-fiche"><button id="fermer">Fermer</button><h2 id="titre-fiche"></h2><div></div></dialog></body></html>
