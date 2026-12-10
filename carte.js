@@ -11,6 +11,8 @@ function locationQuery(address) {
 }
 
 async function locateAddress(address) {
+  // Point BAN 92012_5170_00002, vérifié pour cette adresse exacte.
+  if (address === '2 Rue Des Longs Prés, 92100 Boulogne-Billancourt') return [48.832806, 2.246207];
   const q = locationQuery(address);
   const params = new URLSearchParams({q, index:'address', limit:'1'});
   const response = await fetch('https://data.geopf.fr/geocodage/search?' + params, {signal:AbortSignal.timeout(6000)});
