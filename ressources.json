@@ -348,5 +348,129 @@
     "site": "https://violences-sexuelles.info",
     "contact": "Projet porté par le CRIAVS Île-de-France (Centre Ressources pour les Intervenants auprès des Auteurs de Violences Sexuelles).",
     "image": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_248/https://violences-sexuelles.info/wp-content/uploads/2018/10/cropped-cropped-logo1200.png"
+  },
+  {
+    "type": "Service hospitalier",
+    "nom": "Hôpital Trousseau · Centre de victimologie pour mineurs",
+    "objet": "Soins du psychotraumatisme jusqu’à 18 ans, pour Paris et une partie de l’Île-de-France. Évaluation puis orientation thérapeutique.",
+    "action": "Parents : téléphone ou courriel. Professionnels : demande uniquement par courriel selon les pièces indiquées par le service.",
+    "site": "https://www.aphp.fr/armand-trousseau/service-de-psychopathologie-et-centre-de-victimologie-pour-mineurs",
+    "telephone": "01 44 73 64 10",
+    "email": "secretariat.cvm.trs@aphp.fr",
+    "adresse": "26 avenue du Docteur Arnold-Netter, 75012 Paris"
+  },
+  {
+    "type": "Accueil et orientation",
+    "nom": "LAO POW’HER · Bagnolet",
+    "objet": "Accompagnement des jeunes femmes de 15 à 25 ans victimes de violences sexistes ou sexuelles à Paris ou en Seine-Saint-Denis. Équipe éducative, psychologique et juridique.",
+    "action": "Accueil sur rendez-vous. Porte d’entrée adaptée à une adolescente accompagnée en prévention spécialisée.",
+    "site": "https://asso-idf.hubertine.fr/pow-her",
+    "telephone": "01 71 29 50 02",
+    "email": "accueil@lao.associationpowher.org",
+    "adresse": "79 bis avenue Gallieni, 93170 Bagnolet"
+  },
+  {
+    "type": "Association",
+    "nom": "Hors la Rue · Montreuil",
+    "objet": "Repérage et accompagnement de mineurs étrangers en danger ou en errance, notamment en situation de traite ou d’exploitation. Maraudes et accueil de jour.",
+    "action": "L’équipe éducative peut prendre contact pour une situation d’exploitation ou de rupture avec les institutions. Appeler pour convenir de l’orientation.",
+    "site": "https://horslarue.org/lassociation/contact/",
+    "telephone": "01 41 58 14 65",
+    "email": "contact@horslarue.org",
+    "adresse": "70 rue Douy Delcupe, 93100 Montreuil"
+  },
+  {
+    "type": "Association",
+    "nom": "Women Safe & Children Yvelines",
+    "objet": "Accompagnement interdisciplinaire des femmes et des enfants victimes de violences. Relais pour les familles recherchant un accompagnement dans la durée.",
+    "action": "L’antenne demande d’utiliser son formulaire en ligne pour solliciter un rendez-vous.",
+    "site": "https://www.women-safe.org/yvelines",
+    "telephone": "01 39 10 85 35",
+    "adresse": "9 rue Armagis, 78100 Saint-Germain-en-Laye"
+  },
+  {
+    "type": "Service hospitalier",
+    "nom": "Hôpital Antoine-Béclère · UAPED 92",
+    "objet": "Évaluation médicale, psychologique et sociale d’un enfant ou adolescent victime ou à risque, notamment de violences sexuelles.",
+    "action": "Contacter l’unité située en consultation pédiatrique pour organiser l’accueil. Horaires annoncés de 9 h à 17 h.",
+    "site": "https://hopital-antoine-beclere.aphp.fr/antoine-beclere/service-d-unite-daccueil-pediatrique-enfance-en-danger",
+    "telephone": "01 86 67 80 28",
+    "adresse": "157 rue de la Porte de Trivaux, 92140 Clamart"
+  },
+  {
+    "type": "Service hospitalier",
+    "nom": "UAPED de Fontainebleau",
+    "objet": "Évaluation et accompagnement des mineurs confrontés aux violences. L’unité organise le parcours entre pédiatrie et justice.",
+    "action": "Sur rendez-vous, sur réquisition ou dans le cadre d’une auto-saisine organisée avec la coordinatrice. Appeler avant déplacement.",
+    "site": "https://www.ch-sud-seine-et-marne.fr/offre-de-soins/mere-enfant/unite-d-accueil-pediatrique-enfant-en-danger/",
+    "telephone": "01 60 74 13 31",
+    "email": "uaped@ch-sud77.fr",
+    "adresse": "55 boulevard du Maréchal Joffre, 77300 Fontainebleau",
+    "contact": "Bâtiment Séramy, 1er étage"
+  },
+  {
+    "type": "Service hospitalier",
+    "nom": "UAPED de Marne-la-Vallée · Jossigny",
+    "objet": "Accueil pédiatrique des mineurs victimes ou susceptibles d’être victimes de violences dans le nord de la Seine-et-Marne.",
+    "action": "Le protocole départemental prévoit une demande des autorités judiciaires ou d’un professionnel de santé. Contacter le secrétariat pour préciser le circuit.",
+    "site": "https://www.ghef.fr/index.php/offre-de-soin/unite-daccueil-pediatrique-pour-lenfance-en-danger-uaped",
+    "telephone": "01 61 10 63 56 / 01 61 10 63 57",
+    "adresse": "2-4 cours de la Gondoire, 77600 Jossigny"
+  },
+  {
+    "type": "Service hospitalier",
+    "nom": "Centre hospitalier de Versailles · UAPED",
+    "objet": "Évaluation pluridisciplinaire d’un mineur exposé à des violences dans les Yvelines. L’unité accepte les orientations de professionnels confrontés à ces situations, y compris hors secteur médical.",
+    "action": "L’éducateur peut prendre contact. Les examens médico-légaux judiciaires suivent le circuit de réquisition.",
+    "site": "https://ch-versailles.fr/UAPED/5/5/78",
+    "telephone": "01 39 63 86 29",
+    "email": "uaped.chv@ght78sud.fr",
+    "adresse": "177 rue de Versailles, 78150 Le Chesnay-Rocquencourt"
+  },
+  {
+    "type": "Service hospitalier",
+    "nom": "Centre hospitalier Sud Francilien · UAPED",
+    "objet": "Accueil coordonné de mineurs en danger. Relais départemental pour les équipes de l’Essonne.",
+    "action": "Uniquement sur rendez-vous. Dans le parcours judiciaire, la brigade convient du rendez-vous avec l’unité. Le courriel ne sert pas à prendre rendez-vous.",
+    "site": "https://www.chsf.fr/portail/offre-de-soins-18-25.html?args=OKMso0OEELkxG0reQwxdAMTQqza777OlZMcEE_ZqdQKuJq1YzcyULjy82l5LYEU4Hdk4RhI0tPwfdaQ554GUmQ&offre_soin_service_id=139",
+    "telephone": "01 61 69 51 54",
+    "email": "uaped@chsf.fr",
+    "adresse": "40 avenue Serge Dassault, Corbeil-Essonnes"
+  },
+  {
+    "type": "Accès au droit",
+    "nom": "CIDFF 94 · Point Justice de Créteil",
+    "objet": "Information juridique pour les personnes confrontées à des violences et leurs proches. Relais pour préparer les démarches d’une famille.",
+    "action": "Choisir la permanence « Point Justice Créteil » dans la liste départementale et vérifier le créneau. Conditions d’accueil d’un mineur seul à préciser.",
+    "site": "https://valdemarne.cidff.info/liste-des-permanences/",
+    "adresse": "1 rue François Mauriac, 94000 Créteil"
+  },
+  {
+    "type": "Aide aux victimes",
+    "nom": "CIDFF 95 – France Victimes 95 · Bureau d’aide aux victimes",
+    "objet": "Point d’entrée local pour les victimes et leurs proches. Le CIDFF propose un accompagnement juridique, psychologique et social gratuit et confidentiel.",
+    "action": "Sélectionner la permanence BAV du tribunal de Pontoise. L’accompagnement psychologique relève du réseau du CIDFF, vérifier le lieu du rendez-vous.",
+    "site": "https://valdoise.cidff.info/liste-des-permanences/",
+    "telephone": "01 30 32 72 29",
+    "email": "bav@cidff95.fr",
+    "adresse": "3 rue Victor Hugo, 95300 Pontoise"
+  },
+  {
+    "type": "Service médico-judiciaire",
+    "nom": "Hôpital NOVO · Unité médico-judiciaire",
+    "objet": "Examens médico-légaux et évaluation des victimes d’agressions sexuelles. Activité répartie entre Pontoise et Gonesse.",
+    "action": "Rendez-vous pris par la police ou la gendarmerie après dépôt de plainte.",
+    "site": "https://www.hopital-novo.fr/services/unite-medico-judiciaire",
+    "telephone": "01 30 75 54 07",
+    "contact": "Secrétariat de Pontoise. Site communiqué par l’autorité qui organise le rendez-vous"
+  },
+  {
+    "type": "Ressource et orientation",
+    "nom": "Centre ressource INTIMAGIR Île-de-France",
+    "objet": "Écoute, information et orientation sur les violences sexistes et sexuelles et la vie affective des personnes en situation de handicap. Utile aux équipes éducatives et médico-sociales.",
+    "action": "Prendre contact pour identifier un interlocuteur adapté. Accueil physique et modalités selon l’âge à confirmer.",
+    "site": "https://www.monparcourshandicap.gouv.fr/intimagir/centre-ressource-intimagir-ile-de-france",
+    "telephone": "01 87 86 65 90",
+    "email": "intimagir@creai-idf.fr"
   }
 ]
